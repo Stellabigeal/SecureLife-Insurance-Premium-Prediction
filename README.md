@@ -1,20 +1,20 @@
 # SecureLife Insurance - Insurance Premium Prediction
 
-## 📌 Project Overview
+##  Project Overview
 SecureLife Insurance wanted a **data-driven solution** to predict customer insurance premiums. The goal was to help pricing decisions, manage risk, and improve profitability, using available customer demographics and policy details.
 
 This project explores the data, builds predictive models, and identifies actionable insights.
 
 ---
 
-## 🎯 Problem Statement
+##  Problem Statement
 - **Challenge:** Premium amounts vary widely, while most features in the dataset (age, income, credit score, etc.) have weak predictive power.
 - **Observation:** Premiums are heavily skewed—many low premiums, few extremely high ones—making accurate prediction difficult.
 - **Goal:** Predict insurance premium amounts and determine which factors most influence them.
 
 ---
 
-## 🧩 Dataset
+##  Dataset
 - **Records:** 200,000+  
 - **Features:** 20 (numerical, categorical, text)  
 - **Target:** Premium Amount (highly skewed)  
@@ -22,7 +22,7 @@ This project explores the data, builds predictive models, and identifies actiona
 
 ---
 
-## 🔧 Approach
+##  Approach
 
 ### Data Cleaning & Preprocessing
 - Filled missing values.
@@ -47,7 +47,7 @@ This project explores the data, builds predictive models, and identifies actiona
 
 ---
 
-## 🧠 Key Insights
+##  Key Insights
 - **Low R² explained:**  
   - Most features (age, income, credit score) have weak relationships with premiums.  
   - Premiums are skewed with extreme values.  
@@ -57,14 +57,14 @@ This project explores the data, builds predictive models, and identifies actiona
 
 ---
 
-## ✅ Solution Achieved
+##  Solution Achieved
 - Built a predictive model using HistGradientBoosting.
 - Improved data quality with transformations and outlier handling.
 - Highlighted limitations of the dataset and areas where new data could improve prediction.
 
 ---
 
-## 💡 Recommendations
+##  Recommendations
 1. **Collect More Detailed Data**
    - Claims history, coverage type, lifestyle or driving behavior.
    - Granular policy information.
@@ -81,7 +81,7 @@ This project explores the data, builds predictive models, and identifies actiona
 ---
 
 
-## 📂 Tools & Libraries
+##  Tools & Libraries
 - Python (Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn)
 - Machine Learning: HistGradientBoosting, XGBoost, LightGBM
 
